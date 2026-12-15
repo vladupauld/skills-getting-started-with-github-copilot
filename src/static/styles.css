@@ -63,6 +63,7 @@ section h3 {
   border: 1px solid #ddd;
   border-radius: 5px;
   background-color: #f9f9f9;
+  box-shadow: 0 2px 6px rgba(26, 35, 126, 0.06);
 }
 
 .activity-card h4 {
@@ -72,6 +73,84 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 5px;
+  background-color: #eef1ff;
+}
+
+.participants-section h5 {
+  margin-bottom: 6px;
+  color: #1a237e;
+  font-size: 0.9rem;
+}
+
+.participants-list {
+  list-style: none;
+  padding-left: 0;
+  color: #444;
+  font-size: 0.9rem;
+}
+
+.participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+.participants-list .no-participants {
+  display: block;
+  color: #666;
+  font-style: italic;
+}
+
+.delete-participant-button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #b42318;
+}
+
+.delete-participant-button:hover {
+  background-color: #feeceb;
+  color: #8f1d14;
+}
+
+.delete-participant-button:focus-visible {
+  outline: 2px solid #1a237e;
+  outline-offset: 2px;
+}
+
+.delete-participant-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.delete-participant-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.participant-feedback {
+  margin-top: 8px;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.participant-feedback:not(.hidden) {
+  color: #c62828;
 }
 
 .form-group {
